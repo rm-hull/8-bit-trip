@@ -55,7 +55,7 @@ __metadata:
     eslint-plugin-testing-library: "npm:^7.16.2"
     eslint-plugin-unused-imports: "npm:^4.4.1"
     formik: "npm:^2.4.9"
-    framer-motion: "npm:^14.10.1"
+    framer-motion: "npm:^14.14.0"
     jsdom: "npm:^31.0.1"
     next-themes: "npm:^0.4.6"
     prettier: "npm:^3.9.10"
@@ -7567,11 +7567,11 @@ __metadata:
   languageName: node
   linkType: hard
 
-"framer-motion@npm:^14.10.1":
-  version: 14.10.1
-  resolution: "framer-motion@npm:14.10.1"
+"framer-motion@npm:^14.14.0":
+  version: 14.14.0
+  resolution: "framer-motion@npm:14.14.0"
   dependencies:
-    motion-dom: "npm:14.10.1"
+    motion-dom: "npm:14.14.0"
     motion-utils: "npm:14.7.0"
     tslib: "npm:^2.4.0"
   peerDependencies:
@@ -7585,7 +7585,7 @@ __metadata:
       optional: true
     remix:
       optional: true
-  checksum: 10/462b61a6012c1dcc5b09430d1a9114441daead73832909331ac7cb27121476fe9befbf6eb4d7aa969e2168ac0151eb6992f147c42e8f7a54188a16d4fdf6a022
+  checksum: 10/563b51a3d9030d91362e374d32bb2a2011a27ad22795dcb5935d544ad3c9a7054a25792d4736616fcb305aec4c8ce4d9941f59cb1e1601bdcdcfcf619991aba8
   languageName: node
   linkType: hard
 
@@ -9117,12 +9117,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"motion-dom@npm:14.10.1":
-  version: 14.10.1
-  resolution: "motion-dom@npm:14.10.1"
+"motion-dom@npm:14.14.0":
+  version: 14.14.0
+  resolution: "motion-dom@npm:14.14.0"
   dependencies:
     motion-utils: "npm:14.7.0"
-  checksum: 10/f01fe9ae55ae6203c94e85244eae08fd92f1eed1e4ddc47160aea0bb5620ec92da86dc26c9974abbbbf89077d75581dcd0f4e282ac69b8eaf97c239ea012da9a
+  checksum: 10/fdb045a3efb315ec5f9ba29767e6872dd2cb2c9c97ff8910f2ef31adeeca176312b1b8b558014bf285447559e3a431a3612b07c95813b3d69fc19fd639060ff0
   languageName: node
   linkType: hard
 
