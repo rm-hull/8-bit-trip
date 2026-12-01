@@ -15,7 +15,7 @@ __metadata:
     "@emotion/react": "npm:^11.14.0"
     "@emotion/styled": "npm:^11.14.1"
     "@rm-hull/chakra-error-fallback": "npm:^0.1.6"
-    "@rolldown/plugin-babel": "npm:^0.3.0"
+    "@rolldown/plugin-babel": "npm:^0.3.2"
     "@tanstack/react-router": "npm:^1.170.46"
     "@tanstack/react-router-devtools": "npm:^1.167.4"
     "@tanstack/router-plugin": "npm:^1.169.0"
@@ -3136,9 +3136,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@rolldown/plugin-babel@npm:^0.3.0":
-  version: 0.3.0
-  resolution: "@rolldown/plugin-babel@npm:0.3.0"
+"@rolldown/plugin-babel@npm:^0.3.2":
+  version: 0.3.2
+  resolution: "@rolldown/plugin-babel@npm:0.3.2"
   dependencies:
     artichokie: "npm:^0.4.5"
     picomatch: "npm:^4.0.7"
@@ -3155,7 +3155,7 @@ __metadata:
       optional: true
     vite:
       optional: true
-  checksum: 10/42aea0ad11f290bf818dee6a9b86017cc6d4d24094b997e25436647e7ec8055120cbd1eaef1a668be62cda80fd3086b90fd07063494bc4a291caacc1930d8daf
+  checksum: 10/df0c7a7d91d71d58f2be0944554be9e78c4f431599656784d2ec301999e76a9643378e535740ba60231b83d29068b7cac3a452aa57e860518d6c55bfcc44f81a
   languageName: node
   linkType: hard
 
